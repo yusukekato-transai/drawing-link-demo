@@ -1,0 +1,108 @@
+{
+  "originalImage": {
+    "width": 1754,
+    "height": 1241
+  },
+  "overlapRatio": 0.1,
+  "sections": [
+    {
+      "section": "section_1_1",
+      "row": 1,
+      "col": 1,
+      "left": 0,
+      "top": 0,
+      "width": 671,
+      "height": 475,
+      "originalWidth": 1754,
+      "originalHeight": 1241
+    },
+    {
+      "section": "section_1_2",
+      "row": 1,
+      "col": 2,
+      "left": 497,
+      "top": 0,
+      "width": 758,
+      "height": 475,
+      "originalWidth": 1754,
+      "originalHeight": 1241
+    },
+    {
+      "section": "section_1_3",
+      "row": 1,
+      "col": 3,
+      "left": 1081,
+      "top": 0,
+      "width": 673,
+      "height": 475,
+      "originalWidth": 1754,
+      "originalHeight": 1241
+    },
+    {
+      "section": "section_2_1",
+      "row": 2,
+      "col": 1,
+      "left": 0,
+      "top": 351,
+      "width": 671,
+      "height": 537,
+      "originalWidth": 1754,
+      "originalHeight": 1241
+    },
+    {
+      "section": "section_2_2",
+      "row": 2,
+      "col": 2,
+      "left": 497,
+      "top": 351,
+      "width": 758,
+      "height": 537,
+      "originalWidth": 1754,
+      "originalHeight": 1241
+    },
+    {
+      "section": "section_2_3",
+      "row": 2,
+      "col": 3,
+      "left": 1081,
+      "top": 351,
+      "width": 673,
+      "height": 537,
+      "originalWidth": 1754,
+      "originalHeight": 1241
+    },
+    {
+      "section": "section_3_1",
+      "row": 3,
+      "col": 1,
+      "left": 0,
+      "top": 764,
+      "width": 671,
+      "height": 477,
+      "originalWidth": 1754,
+      "originalHeight": 1241
+    },
+    {
+      "section": "section_3_2",
+      "row": 3,
+      "col": 2,
+      "left": 497,
+      "top": 764,
+      "width": 758,
+      "height": 477,
+      "originalWidth": 1754,
+      "originalHeight": 1241
+    },
+    {
+      "section": "section_3_3",
+      "row": 3,
+      "col": 3,
+      "left": 1081,
+      "top": 764,
+      "width": 673,
+      "height": 477,
+      "originalWidth": 1754,
+      "originalHeight": 1241
+    }
+  ]
+}
