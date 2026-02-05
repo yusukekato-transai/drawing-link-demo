@@ -19,6 +19,7 @@ export interface RelatedDrawing {
   pageNumber: number;
   imagePath: string;
   isOutOfRange?: boolean;  // C-126以降のページ（サンプルデータ範囲外）
+  isASeries?: boolean;     // A系列図面（今回のサンプルデータに含まれない）
 }
 
 export type DrawingType = 'structure' | 'rebar' | 'section' | 'detail';
@@ -135,8 +136,8 @@ export const drawingAreas: DrawingArea[] = [
       height: 26.18,
     },
     relatedDrawings: [
-      { id: 'yakuhin1-1', title: '1号薬品沈でん池 階段室改修図', type: 'structure', pageNumber: 16, imagePath: '/drawings/page-023.png' },
-      { id: 'yakuhin1-2', title: '1号薬品沈でん池 排気塔改修図', type: 'structure', pageNumber: 17, imagePath: '/drawings/page-024.png' },
+      { id: 'yakuhin1-1', title: '1号薬品沈でん池 階段室改修図', type: 'structure', pageNumber: 16, imagePath: '', isASeries: true },
+      { id: 'yakuhin1-2', title: '1号薬品沈でん池 排気塔改修図', type: 'structure', pageNumber: 17, imagePath: '', isASeries: true },
       { id: 'yakuhin1-3', title: '1号薬品沈でん池改修図(1)', type: 'structure', pageNumber: 111, imagePath: '/drawings/page-118.png' },
       { id: 'yakuhin1-4', title: '1号薬品沈でん池改修図(2)', type: 'structure', pageNumber: 112, imagePath: '/drawings/page-119.png' },
       { id: 'yakuhin1-5', title: '1号薬品沈でん池改修図(3)', type: 'structure', pageNumber: 113, imagePath: '/drawings/page-120.png' },
@@ -158,8 +159,8 @@ export const drawingAreas: DrawingArea[] = [
       height: 25.96,
     },
     relatedDrawings: [
-      { id: 'yakuhin2-1', title: '2号薬品沈でん池 階段室改修図', type: 'structure', pageNumber: 18, imagePath: '/drawings/page-025.png' },
-      { id: 'yakuhin2-2', title: '2号薬品沈でん池 排気塔改修図', type: 'structure', pageNumber: 19, imagePath: '/drawings/page-026.png' },
+      { id: 'yakuhin2-1', title: '2号薬品沈でん池 階段室改修図', type: 'structure', pageNumber: 18, imagePath: '', isASeries: true },
+      { id: 'yakuhin2-2', title: '2号薬品沈でん池 排気塔改修図', type: 'structure', pageNumber: 19, imagePath: '', isASeries: true },
       { id: 'yakuhin2-3', title: '2号薬品沈でん池改修図(1)', type: 'structure', pageNumber: 159, imagePath: '', isOutOfRange: true },
       { id: 'yakuhin2-4', title: '2号薬品沈でん池改修図(2)', type: 'structure', pageNumber: 160, imagePath: '', isOutOfRange: true },
       { id: 'yakuhin2-5', title: '2号薬品沈でん池改修図(3)', type: 'structure', pageNumber: 161, imagePath: '', isOutOfRange: true },
@@ -178,9 +179,9 @@ export const drawingAreas: DrawingArea[] = [
       height: 25.96,
     },
     relatedDrawings: [
-      { id: 'yakuhin3-1', title: '3号薬品沈でん池 階段室意匠図', type: 'structure', pageNumber: 7, imagePath: '/drawings/page-014.png' },
-      { id: 'yakuhin3-2', title: '3号薬品沈でん池 階段室伏図・軸組図・部材リスト', type: 'structure', pageNumber: 14, imagePath: '/drawings/page-021.png' },
-      { id: 'yakuhin3-3', title: '3号薬品沈でん池 階段室 各部配筋図', type: 'rebar', pageNumber: 15, imagePath: '/drawings/page-022.png' },
+      { id: 'yakuhin3-1', title: '3号薬品沈でん池 階段室意匠図', type: 'structure', pageNumber: 7, imagePath: '', isASeries: true },
+      { id: 'yakuhin3-2', title: '3号薬品沈でん池 階段室伏図・軸組図・部材リスト', type: 'structure', pageNumber: 14, imagePath: '', isASeries: true },
+      { id: 'yakuhin3-3', title: '3号薬品沈でん池 階段室 各部配筋図', type: 'rebar', pageNumber: 15, imagePath: '', isASeries: true },
       { id: 'yakuhin3-4', title: '3号薬品沈でん池構造図(1)', type: 'structure', pageNumber: 206, imagePath: '', isOutOfRange: true },
       { id: 'yakuhin3-5', title: '3号薬品沈でん池構造図(2)', type: 'structure', pageNumber: 207, imagePath: '', isOutOfRange: true },
       { id: 'yakuhin3-6', title: '3号薬品沈でん池構造図(3)', type: 'structure', pageNumber: 208, imagePath: '', isOutOfRange: true },

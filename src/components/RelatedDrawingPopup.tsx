@@ -10,9 +10,12 @@ interface RelatedDrawingPopupProps {
 
 function RelatedDrawingPopup({ area, onSelect, onClose }: RelatedDrawingPopupProps) {
   const [showOutOfRangeMessage, setShowOutOfRangeMessage] = useState(false);
+  const [showASeriesMessage, setShowASeriesMessage] = useState(false);
 
   const handleDrawingClick = (drawing: RelatedDrawing) => {
-    if (drawing.isOutOfRange) {
+    if (drawing.isASeries) {
+      setShowASeriesMessage(true);
+    } else if (drawing.isOutOfRange) {
       setShowOutOfRangeMessage(true);
     } else {
       onSelect(drawing);
@@ -31,6 +34,25 @@ function RelatedDrawingPopup({ area, onSelect, onClose }: RelatedDrawingPopupPro
           </button>
         </div>
         <div className="popup-body">
+          {/* A系列メッセージ */}
+          {showASeriesMessage && (
+            <div className="out-of-range-message">
+              <div className="out-of-range-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M12 8v4M12 16h.01" />
+                </svg>
+              </div>
+              <p>この図面はA系列（建築図面）であり、今回のサンプルデータにはC系列（土木図面）のみ含まれています。実際にお使いいただく際はこちらの図面もご覧になれます。</p>
+              <button
+                className="out-of-range-close"
+                onClick={() => setShowASeriesMessage(false)}
+              >
+                閉じる
+              </button>
+            </div>
+          )}
+
           {/* 範囲外メッセージ */}
           {showOutOfRangeMessage && (
             <div className="out-of-range-message">
@@ -54,7 +76,7 @@ function RelatedDrawingPopup({ area, onSelect, onClose }: RelatedDrawingPopupPro
             {area.relatedDrawings.map((drawing) => (
               <div
                 key={drawing.id}
-                className={`drawing-item ${drawing.isOutOfRange ? 'out-of-range' : ''}`}
+                className={`drawing-item ${drawing.isOutOfRange || drawing.isASeries ? 'out-of-range' : ''}`}
                 onClick={() => handleDrawingClick(drawing)}
               >
                 <div className="drawing-item-icon">
@@ -63,6 +85,9 @@ function RelatedDrawingPopup({ area, onSelect, onClose }: RelatedDrawingPopupPro
                 <div className="drawing-item-info">
                   <div className="drawing-item-title">
                     {drawing.title}
+                    {drawing.isASeries && (
+                      <span className="out-of-range-badge">A系列</span>
+                    )}
                     {drawing.isOutOfRange && (
                       <span className="out-of-range-badge">範囲外</span>
                     )}
